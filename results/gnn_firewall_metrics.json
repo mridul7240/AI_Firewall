@@ -1,0 +1,19 @@
+{
+  "train_metrics": {
+    "loss": 0.23371052742004395,
+    "accuracy": 0.912,
+    "precision": 0.8920079260237781,
+    "recall": 0.9908290535583272,
+    "f1": 0.9388251651025373
+  },
+  "test_metrics": {
+    "accuracy": 0.78425,
+    "precision": 0.7196323046618516,
+    "recall": 0.995910949568378,
+    "f1": 0.8355250619401563
+  },
+  "max_samples": 4000,
+  "epochs": 25,
+  "hidden_dim": 64,
+  "random_state": 42
+}

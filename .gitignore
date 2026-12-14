@@ -1,0 +1,16 @@
+# Python environments and cache files
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.vscode/
+
+# Generated model artifacts and runtime data
+models/*.pt
+models/*.pkl
+models/*.zip
+models/*.pth
+# Local configuration/logs
+.streamlit/secrets.toml
+*.log
